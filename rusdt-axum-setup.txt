@@ -1,0 +1,25 @@
+# New project
+cargo new project-name
+
+# Axum web dependencies
+cargo install sqlx-cli --no-default-features --features rustls,postgres
+cargo install cargo-watch
+
+cargo add axum && \
+cargo add tokio --features full && \
+cargo add sqlx --features runtime-tokio-rustls,postgres,uuid,chrono,migrate && \
+cargo add serde --features derive && \
+cargo add serde_json && \
+cargo add tower && \
+cargo add tower-http --features trace,cors,compression-full && \
+cargo add tracing && \
+cargo add tracing-subscriber && \
+cargo add uuid --features serde,v4 && \
+cargo add thiserror && \
+cargo add anyhow && \
+cargo add validator --features derive \
+cargo add chrono --features serde \
+cargo add config \
+cargo add dotenvy \
+cargo add async-trait \
+cargo add secrecy \
